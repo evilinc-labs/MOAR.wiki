@@ -27,11 +27,16 @@ If you'd like to keep automatic printing on, that's fine too, skip that step and
 This is what usually confuses people. A supply chest in the context of MOAR is a chest that you personally designate as the chest(s) that resources are to be pulled from, in order to create your build. Here's how you do that:
 
 **How to add a supply chest**
+
 The easiest way to do this is by walking up to the chest you'd like to add as a supply chest, facing it directly, and using the argument:
+
 `/printer supply add`
 
+
 You can also remove supply chests by using the removal command:
+
 `/printer supply remove`
+
 
 These are not added automatically, you have to specify these commands and assign them yourself.
 
